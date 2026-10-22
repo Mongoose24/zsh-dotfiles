@@ -32,6 +32,7 @@ alias duno='dust --no-percent-bars'
 alias lsblko='sudo lsblk -o NAME,SIZE,TYPE,FSTYPE,MOUNTPOINTS'
 alias p3='python3'
 alias dockerps="docker ps --format '{{.Names}}'"
+alias ldocker="lazydocker"
 alias pc="pastel color"
 
 # TMUX aliases
