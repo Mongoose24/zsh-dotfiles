@@ -41,6 +41,18 @@ prepend_rules = [
 ]
 
 [[plugin.prepend_previewers]]
-url = "*.{txt,md,markdown,mdown,mkd,mkdn,mdx,json,jsonc,toml,yaml,yml,css,html,js,ts,sh,py,rs,lua,conf,ini,log}"
+url = "*.md"
 run = "leaf"
+
+[[plugin.prepend_previewers]]
+url = "*.{txt,markdown,mdown,mkd,mkdn,mdx,json,jsonc,toml,yaml,yml,css,html,js,ts,sh,py,rs,lua,conf,ini,log}"
+run = "bat"
+
+[[plugin.prepend_previewers]]
+mime = "text/*"
+run = "bat"
+
+[[plugin.prepend_previewers]]
+mime = "application/{json,ndjson}"
+run = "bat"
 
