@@ -33,7 +33,6 @@ plugins=(
 
 FUNCNEST=99
 source $ZSH/oh-my-zsh.sh
-
 source $ZSH_CUSTOM/custom.zsh
 
 # Clear screen, keep buffer
@@ -43,3 +42,4 @@ clear-keep-buffer() {
 zle -N clear-keep-buffer
 bindkey '^Xl' clear-keep-buffer
 source /$HOME/.local/share/leaf/completions/_leaf
+bindkey '^I' autosuggest-accept
