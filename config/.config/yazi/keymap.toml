@@ -17,7 +17,7 @@ run = "noop"
 
 [[mgr.prepend_keymap]]
 on = "L"
-run = "shell --block -- leaf '%h'"
+run = "shell --block -- leaf %h"
 desc = "Open in Leaf"
 
 [[mgr.prepend_keymap]]
